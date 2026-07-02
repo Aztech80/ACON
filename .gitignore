@@ -1,0 +1,20 @@
+# --- TIA Portal (general transient/build/cache) ---
+**/IM/SearchIndex/**
+**/IM/Temp/**
+**/IM/*.lock
+**/*.lock
+
+# Logs / diagnostics
+**/Logs/**
+**/*.log
+
+# Common generated runtime/index artifacts seen in TIA projects
+**/System/PEData.idx
+**/System/PEData.plf
+**/SearchIndex/**
+**/write.lock
+
+# Optional OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
